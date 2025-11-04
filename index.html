@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="estilos.css">
+  <meta name="description" content="Spa Salon - Promociones de Marzo">
+  <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+  <title>Spa Salon - Promociones</title>
+</head>
+<body>
+  <div class="linea_rosa ancho margen centrado"></div>
+  
+  <div class="contenedor_principal">
+    <div class="encabezado">
+      <div class="logo">
+        <img src="imagenes/logocabecera.jpg" alt="Logo Spa Salon">
+      </div>
+      <div class="redes_sociales">
+        <a href="#"><img src="imagenes/icono_facebook.jpg" alt="Facebook"></a>
+        <a href="#"><img src="imagenes/icono_instagram.jpg" alt="Instagram"></a>
+        <a href="#"><img src="imagenes/icono_twitter.jpg" alt="Twitter"></a>
+      </div>
+    </div>
+    
+    <div class="menu">
+      <a href="#">Galeria</a>
+      <a href="#">Precios</a>
+      <a href="#">Contactanos</a>
+      <a href="#">Equipo</a>
+    </div>
+        <br>
+    <div class="banner">
+      <h1>PROMOCIONES DE MARZO</h1>
+      <p>Se acerca la época de playa y por eso preparamos estas dos promociones ideales para ti.</p>
+      <div class="botones">
+        <a href="#" class="btn_1">Solicitar Promoción</a>
+        <a href="#" class="btn_2">Ver Video</a>
+      </div>
+    </div>
+    
+    <div class="informacion_productos">
+      <div class="parte1">
+        <h2>Los productos Science of Beauty</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit voluptatum incidunt aut sed, vitae quas vel consequuntur dolorum ullam neque assumende totam. At expedita id minus voluptatem laudantium laboriosum! Voluptates molestias soluta dicta cumque nostrum quas quia totam sint minima. Officila non consequuntur molestias libero at, asperiores vero nam minima.</p>
+      </div>
+      <div class="parte_2">
+        <img src="imagenes/fotovelas.jpg" alt="Productos Science of Beauty">
+      </div>
+    </div>
+    
+    <div class="contenedor_equipo">
+      <h2>Buscamos talento para integrarlos a nuestro equipo</h2>
+      <div class="contenido_equipo">
+        <div class="trabajo_1">
+          <img src="imagenes/fotoaromatizante.jpg" alt="Ambiente del spa">
+        </div>
+        <div class="trabajo_2">
+          <div class="puesto">
+            <h3>Puesto de trabajo para Recepcionista</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiantiae optio surit provident perferendis recienda expedita, aliquid molestias accusamus, quod vero maiores commodi deserunt pariatur, illum distinctio. Sit surit magnam aut.</p>
+          </div>
+          <div class="puesto">
+            <h3>Puesto de trabajo para Masajista</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiantiae optio surit provident perferendis recienda expedita, aliquid molestias accusamus, quod vero maiores commodi deserunt pariatur, illum distinctio. Sit surit magnam aut.</p>
+          </div>
+          <div class="puesto">
+            <h3>Puesto de trabajo para Nutriologo</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiantiae optio surit provident perferendis recienda expedita, aliquid molestias accusamus, quod vero maiores commodi deserunt pariatur, illum distinctio. Sit surit magnam aut.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="newsletter">
+      <div class="noticias_promociones">
+        <div class="salon">
+          <h2>Recibe noticias y promociones de SPA SALON</h2>
+          <p>Un lugar para consentirte de pies a cabeza Servicio de salón estética y Spa personalizado</p>
+          <p><span class="rosita">TELEFONO:</span> 999 420 8871</p>
+          <p><span class="rosita">CORREO:</span> info@spasalon.com</p></div>
+      
+    
+      <div class="formulario">
+        <form action="index.html" method="get" id="formu">
+          <label for="form" class="formu_titulo">Tu dirección de correo electrónico</label>
+          <br>
+          <input type="email" placeholder="tunombre@example.com" class="elemento" name="correo" id="correo">
+          <br><br>
+          <button type="button" class="btn" id="btn_envio">Enviar</button>
+          <br><br>
+        </form>
+      </div></div>
+      
+
+      
+          <div class="instalaciones">
+          <h2>Nuestras Instalaciones</h2>
+          <iframe class="video" src="https://www.youtube.com/embed/w4qaODLR_Xg?si=X9IPMF6EMnhQQuDk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </div>
+  
+    
+    <footer>
+  <div class="footer_logo">
+    <img src="imagenes/logo_spa.png" alt="Logo Spa Salon">
+  </div>
+
+  <div class="footer_datos">
+    <p>ARIADNA DE JESUS LEON ROSEL<br>
+    Programacion WEB<br>
+    7SB</p>
+  </div>
+</footer>
+
+  </div>
+  <script>
+    $("#btn_envio").click(function(){
+      if($("#correo").val() == ""){
+        alert("Por favor, ingresa un correo electrónico")
+        $("#correo").focus();
+        return false;
+      }
+    document.getElementById("formu").submit();
+    }
+      
+    ) 
+  </script>
+</body>
+</html>

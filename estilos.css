@@ -1,0 +1,268 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    line-height: 24px;
+    font-family: Helvetica, sans-serif;
+    font-size: 16px;
+    color: #333;
+}
+
+.linea_rosa {
+    background-color: #ff3281;
+    height: 10px;
+    width: 1200px;
+}
+
+.margen{
+    padding: 10px;
+}
+
+.ancho{
+    max-width: 1200px;
+    margin: auto;
+}
+
+.centrado{
+    text-align: center;
+}
+.contenedor_principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #fff9f1;
+}
+
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.redes_sociales {
+    display: inline-block;
+}
+
+.menu {
+    display: flex;
+    border: black solid 2px;
+    justify-content: center;
+    gap: 40px;
+    padding: 15px;
+    margin: 15px 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.banner {
+    background-image: url(imagenes/fondopiedras.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 390px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.banner h1 {
+    margin-bottom: 20px;
+}
+
+.banner p {
+    margin-bottom: 30px;
+}
+
+.botones {
+    display: flex;
+    gap: 20px;
+}
+
+.btn_1 {
+    padding: 15px 30px;
+    background-color: #ff3281;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+.btn_2 {
+    border: 1px #ff3281 solid;
+    padding: 15px 30px;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+.informacion_productos {
+    display: flex;
+    padding: 40px 20px;
+    background-color: white;
+}
+
+.parte1 {
+    width: 50%;
+    padding-right: 40px;
+}
+
+.parte1 h2 {
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+.parte_2 {
+    width: 50%;
+}
+
+.parte_2 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.contenedor_equipo {
+    padding: 40px 20px;
+}
+
+.contenedor_equipo h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contenido_equipo {
+    display: flex;
+}
+
+.trabajo_1 {
+    width: 50%;
+}
+
+.trabajo_1 img {
+    width: 100%;
+    height: 450px;
+    border-radius: 20px;
+    
+}
+
+.trabajo_2 {
+    width: 50%;
+    padding-left: 40px;
+}
+
+.puesto {
+    margin-bottom: 30px;
+}
+
+.puesto h3 {
+    margin-bottom: 10px;
+}
+
+.newsletter {
+    background-color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.newsletter h2 {
+    margin-bottom: 20px;
+    width: 500px;
+}
+
+.newsletter p {
+    margin-bottom: 20px;
+    width: 500px;
+}
+
+
+.formulario{
+  border: #ff3281 3px solid;
+  width: 500px;
+}
+
+.rosita{
+  color: #ff3281;
+  font-weight: bold;
+}
+
+.formu_titulo{
+  font-weight: bold;
+  font-size: 15px;
+}
+.btn{
+    padding: 1px 60px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+
+}
+
+.noticias_promociones{
+  display: inline-block;
+}
+
+.instalaciones {
+  display: inline-block;
+  width: 50%;
+  height: 50%;
+}
+
+.video{
+  width: 500px;
+  height: 350px;
+}
+
+footer {
+    background-color: #fff9f1;
+    border-bottom: 10px solid #ff3281;
+    padding: 15px 40px;
+    font-size: 14px;
+    font-family: Helvetica, sans-serif;
+    color: #ff3281;
+    width: 1200px;
+    margin: 0 auto;
+}
+
+/* Bloques principales */
+.footer_logo,
+.footer_datos {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.footer_logo {
+    width: 50%;
+    text-align: left;
+}
+
+.footer_logo img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    padding: 10px;
+}
+
+
+.footer_datos {
+    width: 49%;
+    text-align: right;
+    line-height: 1.4;
+}
+
+.footer_datos p {
+    margin: 0;
+    color: #ff3281;
+}
